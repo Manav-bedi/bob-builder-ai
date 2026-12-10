@@ -1,0 +1,21 @@
+test_budget (test_phase1.PhaseOneTests.test_budget) ... ok
+test_coverage (test_phase1.PhaseOneTests.test_coverage) ... ok
+test_deterministic (test_phase1.PhaseOneTests.test_deterministic) ... ok
+test_generate_and_correct (test_phase1.PhaseOneTests.test_generate_and_correct) ... ok
+test_geometry (test_phase1.PhaseOneTests.test_geometry) ... ok
+test_health_and_dashboard (test_phase1.PhaseOneTests.test_health_and_dashboard) ... ok
+test_infeasible (test_phase1.PhaseOneTests.test_infeasible) ... ok
+test_invalid (test_phase1.PhaseOneTests.test_invalid) ... ok
+test_negated_parking (test_phase1.PhaseOneTests.test_negated_parking) ... ok
+test_parse (test_phase1.PhaseOneTests.test_parse) ... ok
+test_expanded_search (test_visual_upgrade.VisualUpgradeTests.test_expanded_search) ... ok
+test_furniture_containment (test_visual_upgrade.VisualUpgradeTests.test_furniture_containment) ... ok
+test_openings (test_visual_upgrade.VisualUpgradeTests.test_openings) ... ok
+test_score_explanation (test_visual_upgrade.VisualUpgradeTests.test_score_explanation) ... ok
+test_static_viewer (test_visual_upgrade.VisualUpgradeTests.test_static_viewer) ... ok
+test_varied_requirements (test_visual_upgrade.VisualUpgradeTests.test_varied_requirements) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.203s
+
+OK

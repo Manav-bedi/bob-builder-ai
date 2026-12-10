@@ -5,9 +5,9 @@ from app.models import Requirements, Prompt
 from app.services.parser import parse
 from app.services.planner import plan
 
-app=FastAPI(title='BOB The Builder AI',version='0.1.0')
+app=FastAPI(title='BOB The Builder AI',version='0.1.1')
 @app.get('/api/health')
-def health(): return {'status':'ok','version':'0.1.0'}
+def health(): return {'status':'ok','version':'0.1.1'}
 @app.post('/api/parse')
 def parse_requirements(prompt:Prompt): return parse(prompt.text)
 @app.post('/api/generate')
