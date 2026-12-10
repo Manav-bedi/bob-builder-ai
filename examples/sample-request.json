@@ -1,0 +1,13 @@
+{
+  "width": 30,
+  "depth": 50,
+  "location": "Rishikesh",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floors": 1,
+  "parking": true,
+  "budget": 3000000,
+  "rate": 1800,
+  "draft_setback": 1,
+  "mode": "family"
+}

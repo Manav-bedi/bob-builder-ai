@@ -1,0 +1,402 @@
+{
+  "requirements": {
+    "width": 30,
+    "depth": 50,
+    "location": "Rishikesh",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floors": 1,
+    "parking": true,
+    "budget": 3000000,
+    "rate": 1800,
+    "draft_setback": 1,
+    "mode": "family"
+  },
+  "ruleset": {
+    "id": "DEMO-01",
+    "description": "Invented teaching constraints; not official building codes for any location.",
+    "front": 5,
+    "rear": 3,
+    "side": 3,
+    "max_coverage": 0.65,
+    "parking_width": 9,
+    "parking_depth": 16,
+    "corridor_width": 4
+  },
+  "draft": {
+    "x": 1,
+    "y": 1,
+    "w": 28,
+    "d": 48
+  },
+  "draft_checks": [
+    {
+      "id": "SETBACK-FRONT",
+      "actual": 1,
+      "limit": 5,
+      "unit": "ft",
+      "pass": false,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-REAR",
+      "actual": 1,
+      "limit": 3,
+      "unit": "ft",
+      "pass": false,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-LEFT",
+      "actual": 1,
+      "limit": 3,
+      "unit": "ft",
+      "pass": false,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-RIGHT",
+      "actual": 1,
+      "limit": 3,
+      "unit": "ft",
+      "pass": false,
+      "operator": ">="
+    },
+    {
+      "id": "PARKING-DEPTH",
+      "actual": 1,
+      "limit": 16,
+      "unit": "ft",
+      "pass": false,
+      "operator": ">="
+    },
+    {
+      "id": "COVERAGE",
+      "actual": 89.6,
+      "limit": 65.0,
+      "unit": "%",
+      "pass": false,
+      "operator": "<="
+    }
+  ],
+  "corrected": {
+    "x": 3,
+    "y": 16,
+    "w": 24,
+    "d": 31
+  },
+  "checks": [
+    {
+      "id": "SETBACK-FRONT",
+      "actual": 16,
+      "limit": 5,
+      "unit": "ft",
+      "pass": true,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-REAR",
+      "actual": 3,
+      "limit": 3,
+      "unit": "ft",
+      "pass": true,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-LEFT",
+      "actual": 3,
+      "limit": 3,
+      "unit": "ft",
+      "pass": true,
+      "operator": ">="
+    },
+    {
+      "id": "SETBACK-RIGHT",
+      "actual": 3,
+      "limit": 3,
+      "unit": "ft",
+      "pass": true,
+      "operator": ">="
+    },
+    {
+      "id": "PARKING-DEPTH",
+      "actual": 16,
+      "limit": 16,
+      "unit": "ft",
+      "pass": true,
+      "operator": ">="
+    },
+    {
+      "id": "COVERAGE",
+      "actual": 49.6,
+      "limit": 65.0,
+      "unit": "%",
+      "pass": true,
+      "operator": "<="
+    }
+  ],
+  "alternatives": [
+    {
+      "rooms": [
+        {
+          "name": "Kitchen",
+          "kind": "Kitchen",
+          "x": 3.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 16.5,
+          "area": 165.0,
+          "door": {
+            "x": 13.0,
+            "y": 24.25
+          }
+        },
+        {
+          "name": "Bathroom 1",
+          "kind": "Bathroom",
+          "x": 3.0,
+          "y": 32.5,
+          "w": 10.0,
+          "d": 14.5,
+          "area": 145.0,
+          "door": {
+            "x": 13.0,
+            "y": 39.75
+          }
+        },
+        {
+          "name": "Living",
+          "kind": "Living",
+          "x": 17.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 11.0,
+          "area": 110.0,
+          "door": {
+            "x": 17.0,
+            "y": 21.5
+          }
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "Bedroom",
+          "x": 17.0,
+          "y": 27.0,
+          "w": 10.0,
+          "d": 10.0,
+          "area": 100.0,
+          "door": {
+            "x": 17.0,
+            "y": 32.0
+          }
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "Bedroom",
+          "x": 17.0,
+          "y": 37.0,
+          "w": 10.0,
+          "d": 10.0,
+          "area": 100.0,
+          "door": {
+            "x": 17.0,
+            "y": 42.0
+          }
+        }
+      ],
+      "corridor": {
+        "x": 13.0,
+        "y": 16,
+        "w": 4,
+        "d": 31
+      },
+      "score": 95.49,
+      "id": "PLAN-01",
+      "footprint": {
+        "x": 3,
+        "y": 16,
+        "w": 24,
+        "d": 31
+      },
+      "area": 744,
+      "estimate": 1339200,
+      "within_budget": true
+    },
+    {
+      "rooms": [
+        {
+          "name": "Kitchen",
+          "kind": "Kitchen",
+          "x": 3.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 14.5,
+          "area": 145.0,
+          "door": {
+            "x": 13.0,
+            "y": 23.25
+          }
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "Bedroom",
+          "x": 3.0,
+          "y": 30.5,
+          "w": 10.0,
+          "d": 16.5,
+          "area": 165.0,
+          "door": {
+            "x": 13.0,
+            "y": 38.75
+          }
+        },
+        {
+          "name": "Living",
+          "kind": "Living",
+          "x": 17.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 12.333333333333334,
+          "area": 123.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 22.166666666666668
+          }
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "Bedroom",
+          "x": 17.0,
+          "y": 28.333333333333336,
+          "w": 10.0,
+          "d": 11.333333333333334,
+          "area": 113.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 34.0
+          }
+        },
+        {
+          "name": "Bathroom 1",
+          "kind": "Bathroom",
+          "x": 17.0,
+          "y": 39.66666666666667,
+          "w": 10.0,
+          "d": 7.333333333333334,
+          "area": 73.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 43.333333333333336
+          }
+        }
+      ],
+      "corridor": {
+        "x": 13.0,
+        "y": 16,
+        "w": 4,
+        "d": 31
+      },
+      "score": 95.23,
+      "id": "PLAN-02",
+      "footprint": {
+        "x": 3,
+        "y": 16,
+        "w": 24,
+        "d": 31
+      },
+      "area": 744,
+      "estimate": 1339200,
+      "within_budget": true
+    },
+    {
+      "rooms": [
+        {
+          "name": "Kitchen",
+          "kind": "Kitchen",
+          "x": 3.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 14.5,
+          "area": 145.0,
+          "door": {
+            "x": 13.0,
+            "y": 23.25
+          }
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "Bedroom",
+          "x": 3.0,
+          "y": 30.5,
+          "w": 10.0,
+          "d": 16.5,
+          "area": 165.0,
+          "door": {
+            "x": 13.0,
+            "y": 38.75
+          }
+        },
+        {
+          "name": "Living",
+          "kind": "Living",
+          "x": 17.0,
+          "y": 16,
+          "w": 10.0,
+          "d": 12.333333333333334,
+          "area": 123.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 22.166666666666668
+          }
+        },
+        {
+          "name": "Bathroom 1",
+          "kind": "Bathroom",
+          "x": 17.0,
+          "y": 28.333333333333336,
+          "w": 10.0,
+          "d": 7.333333333333334,
+          "area": 73.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 32.0
+          }
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "Bedroom",
+          "x": 17.0,
+          "y": 35.66666666666667,
+          "w": 10.0,
+          "d": 11.333333333333334,
+          "area": 113.33333333333334,
+          "door": {
+            "x": 17.0,
+            "y": 41.333333333333336
+          }
+        }
+      ],
+      "corridor": {
+        "x": 13.0,
+        "y": 16,
+        "w": 4,
+        "d": 31
+      },
+      "score": 94.58,
+      "id": "PLAN-03",
+      "footprint": {
+        "x": 3,
+        "y": 16,
+        "w": 24,
+        "d": 31
+      },
+      "area": 744,
+      "estimate": 1339200,
+      "within_budget": true
+    }
+  ],
+  "searched": 240,
+  "status": "generated",
+  "estimate_assumptions": "Built-up envelope area \u00d7 user-entered illustrative rate. No material take-off, structural design, taxes or separate cost breakdown.",
+  "message": "Conceptual candidates generated."
+}
