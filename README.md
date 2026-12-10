@@ -1,6 +1,6 @@
 # BOB — The Builder AI
 
-Residential planning decision-support prototype | Phase I | v0.1.0
+Residential planning decision-support prototype | Phase I | v0.1.1
 
 Team CSE27-462 · Graphic Era Hill University
 
@@ -25,9 +25,9 @@ Linux/macOS: substitute `python3 -m venv .venv` and `.venv/bin/python` for the c
 
 ## Quick demonstration
 
-Paste `30 x 50 ft plot in Rishikesh, 2 bedrooms, 1 bathroom, parking, budget 30 lakh` and click **Extract requirements**. Check the fields, keep Family mode and click **Generate floor plans**. Try the three alternatives, Draft footprint, 3D massing, and its rotation sliders. Then switch to Budget mode and regenerate. Export the result as JSON.
+Paste `30 x 50 ft plot in Rishikesh, 2 bedrooms, 1 bathroom, parking, budget 30 lakh` and click **Extract requirements**. Check the fields, keep Family mode and click **Generate floor plans**. Try the three alternatives, Draft footprint, 3D furnished model, drag/zoom controls, full-height wall toggle and SVG export. Then switch to Budget mode and regenerate. Export the result as JSON.
 
-The sample produces 240 searched arrangements, three ranked alternatives, an envelope of 744 ft², and an illustrative estimate of ₹13,39,200 at ₹1,800/ft². The draft violates all six demonstration checks; the corrected envelope passes those six checks. Budget mode selects a smaller feasible envelope (671.46 ft²; ₹12,08,628). An infeasible request is reported rather than forcing overlapping rooms.
+The sample produces 1,200 searched arrangements, three ranked alternatives, an envelope of 744 ft², and an illustrative estimate of ₹13,39,200 at ₹1,800/ft². The draft violates all six demonstration checks; the corrected envelope passes those six checks. Budget mode selects a smaller feasible envelope (671.46 ft²; ₹12,08,628). An infeasible request is reported rather than forcing overlapping rooms.
 
 ## Architecture
 
@@ -53,7 +53,8 @@ Shared layout JSON -> 2D view / projected 3D massing / cost / export
 | `app/models.py` | Pydantic input schemas |
 | `app/services/parser.py` | Regex and number normalization for English requirements |
 | `app/services/rules.py` | Envelope construction and configurable rule checks |
-| `app/services/planner.py` | Unique permutations, corridor allocation, filtering, ranking, estimate |
+| `app/services/planner.py` | Unique permutations, five wing-width ratios, weighted room allocation, scoring, estimate |
+| `app/services/geometry.py` | Shared wall, opening and furniture geometry |
 | `app/data/demo_rules.json` | Illustrative constraint values |
 | `app/static/` | Browser dashboard, SVG plan and rotatable Canvas projection |
 | `tests/` | Regression tests |
@@ -78,11 +79,12 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/generate -ContentT
 
 ### Algorithm and assumptions
 
-A single-floor rectangular footprint is split into two wings and a central corridor. The baseline enumerates unique room-type sequences and split positions, allocates minimum illustrative dimensions and distributes leftover depth. Invalid allocations are discarded. The score penalizes distance of living room from the entry, living/kitchen separation, and bedroom/bathroom separation along the corridor. The best distinct (non-mirrored) arrangements are returned. The search is deterministic, not ML; it is factorial in room count before duplicate elimination, deliberately bounded to small inputs. Family mode uses the full corrected envelope; Budget mode tries smaller feasible envelopes in increasing size. The budget is compared against the estimate, not enforced as a hard feasibility constraint.
+A single-floor rectangular footprint is split into two wings and a central corridor. The baseline enumerates unique room-type sequences and split positions, tests five wing-width ratios, allocates minimum illustrative dimensions and distributes leftover depth by room-type weights. Invalid allocations are discarded. The score penalizes distance of living room from the entry, living/kitchen separation, and bedroom/bathroom separation along the corridor, and elongated room proportions. The best distinct (non-mirrored) arrangements are returned. The search is deterministic, not ML; it is factorial in room count before duplicate elimination, deliberately bounded to small inputs. Family mode uses the full corrected envelope; Budget mode tries smaller feasible envelopes in increasing size. The budget is compared against the estimate, not enforced as a hard feasibility constraint.
 
 ### Roadmap / limitations
 
 - v0.1.0: single-floor rectangles, limited English extraction, demonstration rules, low-wall 3D projection, area-rate estimate; no database. Location is descriptive only. Room footprints exclude explicit wall thickness and detailed architectural openings. Parking is a conceptual reserved zone, not a vehicle-access design. A failed search means this layout family could not fit, not proof of universal infeasibility.
+- v0.1.1: asymmetric wing search, score explanations, shared door/window/furniture geometry, furnished cutaway projection with orbit and zoom, comparison cards, SVG export. Still single-floor, no validated wall thickness or furniture clearances.
 - v0.2.0: LLM-backed structured requirements with validation, clarification questions and stronger layout search.
 - v0.3.0: sourced jurisdiction rules, verified rule metadata and more geometry checks.
 - v0.4.0: React/Three.js interface, material take-off, database and environmental integrations.

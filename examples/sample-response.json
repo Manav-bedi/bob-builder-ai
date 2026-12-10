@@ -1,15 +1,15 @@
 {
   "requirements": {
-    "width": 30,
-    "depth": 50,
+    "width": 30.0,
+    "depth": 50.0,
     "location": "Rishikesh",
     "bedrooms": 2,
     "bathrooms": 1,
     "floors": 1,
     "parking": true,
-    "budget": 3000000,
-    "rate": 1800,
-    "draft_setback": 1,
+    "budget": 3000000.0,
+    "rate": 1800.0,
+    "draft_setback": 1.0,
     "mode": "family"
   },
   "ruleset": {
@@ -24,15 +24,15 @@
     "corridor_width": 4
   },
   "draft": {
-    "x": 1,
-    "y": 1,
-    "w": 28,
-    "d": 48
+    "x": 1.0,
+    "y": 1.0,
+    "w": 28.0,
+    "d": 48.0
   },
   "draft_checks": [
     {
       "id": "SETBACK-FRONT",
-      "actual": 1,
+      "actual": 1.0,
       "limit": 5,
       "unit": "ft",
       "pass": false,
@@ -40,7 +40,7 @@
     },
     {
       "id": "SETBACK-REAR",
-      "actual": 1,
+      "actual": 1.0,
       "limit": 3,
       "unit": "ft",
       "pass": false,
@@ -48,7 +48,7 @@
     },
     {
       "id": "SETBACK-LEFT",
-      "actual": 1,
+      "actual": 1.0,
       "limit": 3,
       "unit": "ft",
       "pass": false,
@@ -56,7 +56,7 @@
     },
     {
       "id": "SETBACK-RIGHT",
-      "actual": 1,
+      "actual": 1.0,
       "limit": 3,
       "unit": "ft",
       "pass": false,
@@ -64,7 +64,7 @@
     },
     {
       "id": "PARKING-DEPTH",
-      "actual": 1,
+      "actual": 1.0,
       "limit": 16,
       "unit": "ft",
       "pass": false,
@@ -82,8 +82,8 @@
   "corrected": {
     "x": 3,
     "y": 16,
-    "w": 24,
-    "d": 31
+    "w": 24.0,
+    "d": 31.0
   },
   "checks": [
     {
@@ -96,7 +96,7 @@
     },
     {
       "id": "SETBACK-REAR",
-      "actual": 3,
+      "actual": 3.0,
       "limit": 3,
       "unit": "ft",
       "pass": true,
@@ -112,7 +112,7 @@
     },
     {
       "id": "SETBACK-RIGHT",
-      "actual": 3,
+      "actual": 3.0,
       "limit": 3,
       "unit": "ft",
       "pass": true,
@@ -141,199 +141,1002 @@
         {
           "name": "Kitchen",
           "kind": "Kitchen",
-          "x": 3.0,
+          "x": 3,
           "y": 16,
-          "w": 10.0,
-          "d": 16.5,
-          "area": 165.0,
+          "w": 11.0,
+          "d": 13.428571428571429,
+          "area": 147.71428571428572,
           "door": {
-            "x": 13.0,
-            "y": 24.25
-          }
-        },
-        {
-          "name": "Bathroom 1",
-          "kind": "Bathroom",
-          "x": 3.0,
-          "y": 32.5,
-          "w": 10.0,
-          "d": 14.5,
-          "area": 145.0,
-          "door": {
-            "x": 13.0,
-            "y": 39.75
-          }
-        },
-        {
-          "name": "Living",
-          "kind": "Living",
-          "x": 17.0,
-          "y": 16,
-          "w": 10.0,
-          "d": 11.0,
-          "area": 110.0,
-          "door": {
-            "x": 17.0,
-            "y": 21.5
+            "x": 14.0,
+            "y": 22.714285714285715
           }
         },
         {
           "name": "Bedroom 1",
           "kind": "Bedroom",
-          "x": 17.0,
-          "y": 27.0,
-          "w": 10.0,
-          "d": 10.0,
-          "area": 100.0,
+          "x": 3,
+          "y": 29.42857142857143,
+          "w": 11.0,
+          "d": 17.57142857142857,
+          "area": 193.28571428571428,
           "door": {
-            "x": 17.0,
-            "y": 32.0
+            "x": 14.0,
+            "y": 38.214285714285715
+          }
+        },
+        {
+          "name": "Living",
+          "kind": "Living",
+          "x": 18.0,
+          "y": 16,
+          "w": 9.0,
+          "d": 13.777777777777779,
+          "area": 124.0,
+          "door": {
+            "x": 18.0,
+            "y": 22.88888888888889
+          }
+        },
+        {
+          "name": "Bathroom 1",
+          "kind": "Bathroom",
+          "x": 18.0,
+          "y": 29.77777777777778,
+          "w": 9.0,
+          "d": 5.444444444444445,
+          "area": 49.0,
+          "door": {
+            "x": 18.0,
+            "y": 32.5
           }
         },
         {
           "name": "Bedroom 2",
           "kind": "Bedroom",
-          "x": 17.0,
-          "y": 37.0,
-          "w": 10.0,
-          "d": 10.0,
-          "area": 100.0,
+          "x": 18.0,
+          "y": 35.22222222222222,
+          "w": 9.0,
+          "d": 11.777777777777779,
+          "area": 106.0,
           "door": {
-            "x": 17.0,
-            "y": 42.0
+            "x": 18.0,
+            "y": 41.111111111111114
           }
         }
       ],
       "corridor": {
-        "x": 13.0,
+        "x": 14.0,
         "y": 16,
         "w": 4,
-        "d": 31
+        "d": 31.0
       },
-      "score": 95.49,
+      "score": 95.61,
+      "penalties": {
+        "Entry distance": 0.0,
+        "Living / kitchen separation": 0.1,
+        "Bedroom / bath separation": 4.3,
+        "Room proportions": 0
+      },
+      "wing_ratio": 0.55,
       "id": "PLAN-01",
       "footprint": {
         "x": 3,
         "y": 16,
-        "w": 24,
-        "d": 31
+        "w": 24.0,
+        "d": 31.0
       },
-      "area": 744,
-      "estimate": 1339200,
-      "within_budget": true
+      "area": 744.0,
+      "estimate": 1339200.0,
+      "within_budget": true,
+      "geometry": {
+        "walls": [
+          {
+            "x1": 14.0,
+            "y1": 16,
+            "x2": 14.0,
+            "y2": 29.42857142857143,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 3,
+            "y2": 29.42857142857143,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 14.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 14.0,
+            "y1": 29.42857142857143,
+            "x2": 14.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 29.42857142857143,
+            "x2": 3,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 29.42857142857143,
+            "x2": 14.0,
+            "y2": 29.42857142857143,
+            "opening": null
+          },
+          {
+            "x1": 3,
+            "y1": 47.0,
+            "x2": 14.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 16,
+            "x2": 18.0,
+            "y2": 29.77777777777778,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 29.77777777777778,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 29.77777777777778,
+            "x2": 18.0,
+            "y2": 35.22222222222222,
+            "opening": {
+              "kind": "door",
+              "width": 2.994444444444445,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 29.77777777777778,
+            "x2": 27.0,
+            "y2": 35.22222222222222,
+            "opening": {
+              "kind": "window",
+              "width": 2.994444444444445,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 29.77777777777778,
+            "x2": 27.0,
+            "y2": 29.77777777777778,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 35.22222222222222,
+            "x2": 18.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 35.22222222222222,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 35.22222222222222,
+            "x2": 27.0,
+            "y2": 35.22222222222222,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 47.0,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 14.0,
+            "y1": 16,
+            "x2": 18.0,
+            "y2": 16,
+            "opening": {
+              "kind": "door",
+              "width": 3.2,
+              "center": 0.5,
+              "room": "Entrance"
+            }
+          },
+          {
+            "x1": 14.0,
+            "y1": 47.0,
+            "x2": 18.0,
+            "y2": 47.0,
+            "opening": null
+          }
+        ],
+        "openings": [
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 14.0,
+            "y": 22.714285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 3.0,
+            "y": 22.714285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 14.0,
+            "y": 38.214285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 3.0,
+            "y": 38.214285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Living",
+            "x": 18.0,
+            "y": 22.88888888888889,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Living",
+            "x": 27.0,
+            "y": 22.88888888888889,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 2.994444444444445,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 18.0,
+            "y": 32.5,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 2.994444444444445,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 27.0,
+            "y": 32.5,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 18.0,
+            "y": 41.111111111111114,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 27.0,
+            "y": 41.111111111111114,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3.2,
+            "center": 0.5,
+            "room": "Entrance",
+            "x": 16.0,
+            "y": 16.0,
+            "axis": "x"
+          }
+        ],
+        "furniture": [
+          {
+            "name": "Counter",
+            "room": "Kitchen",
+            "x": 3.66,
+            "y": 17.611428571428572,
+            "w": 2.42,
+            "d": 10.071428571428571,
+            "h": 3
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 1",
+            "x": 4.32,
+            "y": 30.834285714285716,
+            "w": 6.050000000000001,
+            "d": 8.434285714285712,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 1",
+            "x": 3.88,
+            "y": 43.13428571428572,
+            "w": 3.08,
+            "d": 3.1628571428571424,
+            "h": 5.5
+          },
+          {
+            "name": "Sofa",
+            "room": "Living",
+            "x": 23.85,
+            "y": 17.653333333333332,
+            "w": 2.43,
+            "d": 8.266666666666667,
+            "h": 2.6
+          },
+          {
+            "name": "Coffee table",
+            "room": "Living",
+            "x": 20.97,
+            "y": 17.653333333333332,
+            "w": 2.25,
+            "d": 3.5822222222222226,
+            "h": 1.5
+          },
+          {
+            "name": "Shower",
+            "room": "Bathroom 1",
+            "x": 22.86,
+            "y": 30.213333333333335,
+            "w": 3.6,
+            "d": 1.9055555555555554,
+            "h": 0.3
+          },
+          {
+            "name": "WC",
+            "room": "Bathroom 1",
+            "x": 23.94,
+            "y": 33.69777777777778,
+            "w": 1.98,
+            "d": 1.1977777777777778,
+            "h": 1.5
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 2",
+            "x": 20.97,
+            "y": 36.16444444444444,
+            "w": 4.95,
+            "d": 5.653333333333333,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 2",
+            "x": 23.759999999999998,
+            "y": 44.40888888888889,
+            "w": 2.5200000000000005,
+            "d": 2.12,
+            "h": 5.5
+          }
+        ],
+        "parking": {
+          "x": 0,
+          "y": 0,
+          "w": 9,
+          "d": 16
+        }
+      },
+      "metrics": {
+        "room_area": 620.0,
+        "circulation_percent": 16.67,
+        "windows": 5,
+        "doors": 6
+      }
     },
     {
       "rooms": [
         {
           "name": "Kitchen",
           "kind": "Kitchen",
-          "x": 3.0,
+          "x": 3,
           "y": 16,
-          "w": 10.0,
-          "d": 14.5,
-          "area": 145.0,
+          "w": 11.0,
+          "d": 13.428571428571429,
+          "area": 147.71428571428572,
           "door": {
-            "x": 13.0,
-            "y": 23.25
+            "x": 14.0,
+            "y": 22.714285714285715
           }
         },
         {
           "name": "Bedroom 1",
           "kind": "Bedroom",
-          "x": 3.0,
-          "y": 30.5,
-          "w": 10.0,
-          "d": 16.5,
-          "area": 165.0,
+          "x": 3,
+          "y": 29.42857142857143,
+          "w": 11.0,
+          "d": 17.57142857142857,
+          "area": 193.28571428571428,
           "door": {
-            "x": 13.0,
-            "y": 38.75
+            "x": 14.0,
+            "y": 38.214285714285715
           }
         },
         {
           "name": "Living",
           "kind": "Living",
-          "x": 17.0,
+          "x": 18.0,
           "y": 16,
-          "w": 10.0,
-          "d": 12.333333333333334,
-          "area": 123.33333333333334,
+          "w": 9.0,
+          "d": 13.777777777777779,
+          "area": 124.0,
           "door": {
-            "x": 17.0,
-            "y": 22.166666666666668
+            "x": 18.0,
+            "y": 22.88888888888889
           }
         },
         {
           "name": "Bedroom 2",
           "kind": "Bedroom",
-          "x": 17.0,
-          "y": 28.333333333333336,
-          "w": 10.0,
-          "d": 11.333333333333334,
-          "area": 113.33333333333334,
+          "x": 18.0,
+          "y": 29.77777777777778,
+          "w": 9.0,
+          "d": 11.777777777777779,
+          "area": 106.0,
           "door": {
-            "x": 17.0,
-            "y": 34.0
+            "x": 18.0,
+            "y": 35.66666666666667
           }
         },
         {
           "name": "Bathroom 1",
           "kind": "Bathroom",
-          "x": 17.0,
-          "y": 39.66666666666667,
-          "w": 10.0,
-          "d": 7.333333333333334,
-          "area": 73.33333333333334,
+          "x": 18.0,
+          "y": 41.55555555555556,
+          "w": 9.0,
+          "d": 5.444444444444445,
+          "area": 49.0,
           "door": {
-            "x": 17.0,
-            "y": 43.333333333333336
+            "x": 18.0,
+            "y": 44.27777777777778
           }
         }
       ],
       "corridor": {
-        "x": 13.0,
+        "x": 14.0,
         "y": 16,
         "w": 4,
-        "d": 31
+        "d": 31.0
       },
-      "score": 95.23,
+      "score": 95.5,
+      "penalties": {
+        "Entry distance": 0.0,
+        "Living / kitchen separation": 0.1,
+        "Bedroom / bath separation": 4.4,
+        "Room proportions": 0
+      },
+      "wing_ratio": 0.55,
       "id": "PLAN-02",
       "footprint": {
         "x": 3,
         "y": 16,
-        "w": 24,
-        "d": 31
+        "w": 24.0,
+        "d": 31.0
       },
-      "area": 744,
-      "estimate": 1339200,
-      "within_budget": true
+      "area": 744.0,
+      "estimate": 1339200.0,
+      "within_budget": true,
+      "geometry": {
+        "walls": [
+          {
+            "x1": 14.0,
+            "y1": 16,
+            "x2": 14.0,
+            "y2": 29.42857142857143,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 3,
+            "y2": 29.42857142857143,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 14.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 14.0,
+            "y1": 29.42857142857143,
+            "x2": 14.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 29.42857142857143,
+            "x2": 3,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 29.42857142857143,
+            "x2": 14.0,
+            "y2": 29.42857142857143,
+            "opening": null
+          },
+          {
+            "x1": 3,
+            "y1": 47.0,
+            "x2": 14.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 16,
+            "x2": 18.0,
+            "y2": 29.77777777777778,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 29.77777777777778,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 29.77777777777778,
+            "x2": 18.0,
+            "y2": 41.55555555555556,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 29.77777777777778,
+            "x2": 27.0,
+            "y2": 41.55555555555556,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 29.77777777777778,
+            "x2": 27.0,
+            "y2": 29.77777777777778,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 41.55555555555556,
+            "x2": 18.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 2.994444444444445,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 41.55555555555556,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 2.994444444444445,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 18.0,
+            "y1": 41.55555555555556,
+            "x2": 27.0,
+            "y2": 41.55555555555556,
+            "opening": null
+          },
+          {
+            "x1": 18.0,
+            "y1": 47.0,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 14.0,
+            "y1": 16,
+            "x2": 18.0,
+            "y2": 16,
+            "opening": {
+              "kind": "door",
+              "width": 3.2,
+              "center": 0.5,
+              "room": "Entrance"
+            }
+          },
+          {
+            "x1": 14.0,
+            "y1": 47.0,
+            "x2": 18.0,
+            "y2": 47.0,
+            "opening": null
+          }
+        ],
+        "openings": [
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 14.0,
+            "y": 22.714285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 3.0,
+            "y": 22.714285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 14.0,
+            "y": 38.214285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 3.0,
+            "y": 38.214285714285715,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Living",
+            "x": 18.0,
+            "y": 22.88888888888889,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Living",
+            "x": 27.0,
+            "y": 22.88888888888889,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 18.0,
+            "y": 35.66666666666667,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 27.0,
+            "y": 35.66666666666667,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 2.994444444444445,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 18.0,
+            "y": 44.27777777777778,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 2.994444444444445,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 27.0,
+            "y": 44.27777777777778,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3.2,
+            "center": 0.5,
+            "room": "Entrance",
+            "x": 16.0,
+            "y": 16.0,
+            "axis": "x"
+          }
+        ],
+        "furniture": [
+          {
+            "name": "Counter",
+            "room": "Kitchen",
+            "x": 3.66,
+            "y": 17.611428571428572,
+            "w": 2.42,
+            "d": 10.071428571428571,
+            "h": 3
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 1",
+            "x": 4.32,
+            "y": 30.834285714285716,
+            "w": 6.050000000000001,
+            "d": 8.434285714285712,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 1",
+            "x": 3.88,
+            "y": 43.13428571428572,
+            "w": 3.08,
+            "d": 3.1628571428571424,
+            "h": 5.5
+          },
+          {
+            "name": "Sofa",
+            "room": "Living",
+            "x": 23.85,
+            "y": 17.653333333333332,
+            "w": 2.43,
+            "d": 8.266666666666667,
+            "h": 2.6
+          },
+          {
+            "name": "Coffee table",
+            "room": "Living",
+            "x": 20.97,
+            "y": 17.653333333333332,
+            "w": 2.25,
+            "d": 3.5822222222222226,
+            "h": 1.5
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 2",
+            "x": 20.97,
+            "y": 30.720000000000002,
+            "w": 4.95,
+            "d": 5.653333333333333,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 2",
+            "x": 23.759999999999998,
+            "y": 38.964444444444446,
+            "w": 2.5200000000000005,
+            "d": 2.12,
+            "h": 5.5
+          },
+          {
+            "name": "Shower",
+            "room": "Bathroom 1",
+            "x": 22.86,
+            "y": 41.99111111111111,
+            "w": 3.6,
+            "d": 1.9055555555555554,
+            "h": 0.3
+          },
+          {
+            "name": "WC",
+            "room": "Bathroom 1",
+            "x": 23.94,
+            "y": 45.47555555555556,
+            "w": 1.98,
+            "d": 1.1977777777777778,
+            "h": 1.5
+          }
+        ],
+        "parking": {
+          "x": 0,
+          "y": 0,
+          "w": 9,
+          "d": 16
+        }
+      },
+      "metrics": {
+        "room_area": 620.0,
+        "circulation_percent": 16.67,
+        "windows": 5,
+        "doors": 6
+      }
     },
     {
       "rooms": [
         {
           "name": "Kitchen",
           "kind": "Kitchen",
-          "x": 3.0,
+          "x": 3,
           "y": 16,
           "w": 10.0,
-          "d": 14.5,
-          "area": 145.0,
+          "d": 10.75,
+          "area": 107.5,
           "door": {
             "x": 13.0,
-            "y": 23.25
+            "y": 21.375
           }
         },
         {
           "name": "Bedroom 1",
           "kind": "Bedroom",
-          "x": 3.0,
-          "y": 30.5,
+          "x": 3,
+          "y": 26.75,
           "w": 10.0,
-          "d": 16.5,
-          "area": 165.0,
+          "d": 14.0,
+          "area": 140.0,
           "door": {
             "x": 13.0,
-            "y": 38.75
+            "y": 33.75
+          }
+        },
+        {
+          "name": "Bathroom 1",
+          "kind": "Bathroom",
+          "x": 3,
+          "y": 40.75,
+          "w": 10.0,
+          "d": 6.25,
+          "area": 62.5,
+          "door": {
+            "x": 13.0,
+            "y": 43.875
           }
         },
         {
@@ -342,37 +1145,24 @@
           "x": 17.0,
           "y": 16,
           "w": 10.0,
-          "d": 12.333333333333334,
-          "area": 123.33333333333334,
+          "d": 17.2,
+          "area": 172.0,
           "door": {
             "x": 17.0,
-            "y": 22.166666666666668
-          }
-        },
-        {
-          "name": "Bathroom 1",
-          "kind": "Bathroom",
-          "x": 17.0,
-          "y": 28.333333333333336,
-          "w": 10.0,
-          "d": 7.333333333333334,
-          "area": 73.33333333333334,
-          "door": {
-            "x": 17.0,
-            "y": 32.0
+            "y": 24.6
           }
         },
         {
           "name": "Bedroom 2",
           "kind": "Bedroom",
           "x": 17.0,
-          "y": 35.66666666666667,
+          "y": 33.2,
           "w": 10.0,
-          "d": 11.333333333333334,
-          "area": 113.33333333333334,
+          "d": 13.8,
+          "area": 138.0,
           "door": {
             "x": 17.0,
-            "y": 41.333333333333336
+            "y": 40.1
           }
         }
       ],
@@ -380,22 +1170,417 @@
         "x": 13.0,
         "y": 16,
         "w": 4,
-        "d": 31
+        "d": 31.0
       },
-      "score": 94.58,
+      "score": 93.98,
+      "penalties": {
+        "Entry distance": 0.0,
+        "Living / kitchen separation": 1.77,
+        "Bedroom / bath separation": 4.17,
+        "Room proportions": 0.08
+      },
+      "wing_ratio": 0.5,
       "id": "PLAN-03",
       "footprint": {
         "x": 3,
         "y": 16,
-        "w": 24,
-        "d": 31
+        "w": 24.0,
+        "d": 31.0
       },
-      "area": 744,
-      "estimate": 1339200,
-      "within_budget": true
+      "area": 744.0,
+      "estimate": 1339200.0,
+      "within_budget": true,
+      "geometry": {
+        "walls": [
+          {
+            "x1": 13.0,
+            "y1": 16,
+            "x2": 13.0,
+            "y2": 26.75,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 3,
+            "y2": 26.75,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Kitchen"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 16,
+            "x2": 13.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 13.0,
+            "y1": 26.75,
+            "x2": 13.0,
+            "y2": 40.75,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 26.75,
+            "x2": 3,
+            "y2": 40.75,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 26.75,
+            "x2": 13.0,
+            "y2": 26.75,
+            "opening": null
+          },
+          {
+            "x1": 13.0,
+            "y1": 40.75,
+            "x2": 13.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 40.75,
+            "x2": 3,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 3.4375000000000004,
+              "center": 0.5,
+              "room": "Bathroom 1"
+            }
+          },
+          {
+            "x1": 3,
+            "y1": 40.75,
+            "x2": 13.0,
+            "y2": 40.75,
+            "opening": null
+          },
+          {
+            "x1": 3,
+            "y1": 47.0,
+            "x2": 13.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 17.0,
+            "y1": 16,
+            "x2": 17.0,
+            "y2": 33.2,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 33.2,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Living"
+            }
+          },
+          {
+            "x1": 17.0,
+            "y1": 16,
+            "x2": 27.0,
+            "y2": 16,
+            "opening": null
+          },
+          {
+            "x1": 17.0,
+            "y1": 33.2,
+            "x2": 17.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "door",
+              "width": 3,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 27.0,
+            "y1": 33.2,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": {
+              "kind": "window",
+              "width": 4,
+              "center": 0.5,
+              "room": "Bedroom 2"
+            }
+          },
+          {
+            "x1": 17.0,
+            "y1": 33.2,
+            "x2": 27.0,
+            "y2": 33.2,
+            "opening": null
+          },
+          {
+            "x1": 17.0,
+            "y1": 47.0,
+            "x2": 27.0,
+            "y2": 47.0,
+            "opening": null
+          },
+          {
+            "x1": 13.0,
+            "y1": 16,
+            "x2": 17.0,
+            "y2": 16,
+            "opening": {
+              "kind": "door",
+              "width": 3.2,
+              "center": 0.5,
+              "room": "Entrance"
+            }
+          },
+          {
+            "x1": 13.0,
+            "y1": 47.0,
+            "x2": 17.0,
+            "y2": 47.0,
+            "opening": null
+          }
+        ],
+        "openings": [
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 13.0,
+            "y": 21.375,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Kitchen",
+            "x": 3.0,
+            "y": 21.375,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 13.0,
+            "y": 33.75,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 1",
+            "x": 3.0,
+            "y": 33.75,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 13.0,
+            "y": 43.875,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 3.4375000000000004,
+            "center": 0.5,
+            "room": "Bathroom 1",
+            "x": 3.0,
+            "y": 43.875,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Living",
+            "x": 17.0,
+            "y": 24.6,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Living",
+            "x": 27.0,
+            "y": 24.6,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 17.0,
+            "y": 40.1,
+            "axis": "y"
+          },
+          {
+            "kind": "window",
+            "width": 4,
+            "center": 0.5,
+            "room": "Bedroom 2",
+            "x": 27.0,
+            "y": 40.1,
+            "axis": "y"
+          },
+          {
+            "kind": "door",
+            "width": 3.2,
+            "center": 0.5,
+            "room": "Entrance",
+            "x": 15.0,
+            "y": 16.0,
+            "axis": "x"
+          }
+        ],
+        "furniture": [
+          {
+            "name": "Counter",
+            "room": "Kitchen",
+            "x": 3.6,
+            "y": 17.29,
+            "w": 2.2,
+            "d": 8.0625,
+            "h": 3
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 1",
+            "x": 4.2,
+            "y": 27.87,
+            "w": 5.5,
+            "d": 6.72,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 1",
+            "x": 3.8,
+            "y": 37.67,
+            "w": 2.8000000000000003,
+            "d": 2.52,
+            "h": 5.5
+          },
+          {
+            "name": "Shower",
+            "room": "Bathroom 1",
+            "x": 3.6,
+            "y": 41.25,
+            "w": 4.0,
+            "d": 2.1875,
+            "h": 0.3
+          },
+          {
+            "name": "WC",
+            "room": "Bathroom 1",
+            "x": 4.2,
+            "y": 45.25,
+            "w": 2.2,
+            "d": 1.375,
+            "h": 1.5
+          },
+          {
+            "name": "Sofa",
+            "room": "Living",
+            "x": 23.5,
+            "y": 18.064,
+            "w": 2.7,
+            "d": 10.319999999999999,
+            "h": 2.6
+          },
+          {
+            "name": "Coffee table",
+            "room": "Living",
+            "x": 20.3,
+            "y": 18.064,
+            "w": 2.5,
+            "d": 4.4719999999999995,
+            "h": 1.5
+          },
+          {
+            "name": "Bed",
+            "room": "Bedroom 2",
+            "x": 20.3,
+            "y": 34.304,
+            "w": 5.5,
+            "d": 6.624,
+            "h": 1.8
+          },
+          {
+            "name": "Wardrobe",
+            "room": "Bedroom 2",
+            "x": 23.4,
+            "y": 43.964000000000006,
+            "w": 2.8000000000000003,
+            "d": 2.484,
+            "h": 5.5
+          }
+        ],
+        "parking": {
+          "x": 0,
+          "y": 0,
+          "w": 9,
+          "d": 16
+        }
+      },
+      "metrics": {
+        "room_area": 620.0,
+        "circulation_percent": 16.67,
+        "windows": 5,
+        "doors": 6
+      }
     }
   ],
-  "searched": 240,
+  "searched": 1200,
   "status": "generated",
   "estimate_assumptions": "Built-up envelope area \u00d7 user-entered illustrative rate. No material take-off, structural design, taxes or separate cost breakdown.",
   "message": "Conceptual candidates generated."
