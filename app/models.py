@@ -21,3 +21,7 @@ class Requirements(BaseModel):
 
 class Prompt(BaseModel):
     text: str = Field(min_length=1, max_length=2000)
+
+class AssistantRequest(BaseModel):
+    text: str = Field(min_length=1, max_length=2000)
+    previous: dict[str, str | int | float | bool | None] = Field(default_factory=dict, max_length=11)

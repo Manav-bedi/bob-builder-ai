@@ -1,6 +1,6 @@
 # BOB — The Builder AI
 
-Residential planning decision-support prototype | Phase I | v0.1.1
+Residential planning decision-support prototype | Phase I | v0.2.0
 
 Team CSE27-462 · Graphic Era Hill University
 
@@ -52,6 +52,7 @@ Shared layout JSON -> 2D view / projected 3D massing / cost / export
 | `app/main.py` | API routes and static dashboard |
 | `app/models.py` | Pydantic input schemas |
 | `app/services/parser.py` | Regex and number normalization for English requirements |
+| `app/services/assistant.py` | Optional model adapters, conversation draft validation and offline clarification |
 | `app/services/rules.py` | Envelope construction and configurable rule checks |
 | `app/services/planner.py` | Unique permutations, five wing-width ratios, weighted room allocation, scoring, estimate |
 | `app/services/geometry.py` | Shared wall, opening and furniture geometry |
@@ -67,6 +68,8 @@ Shared layout JSON -> 2D view / projected 3D massing / cost / export
 | --- | --- | --- |
 | GET | `/api/health` | Service status and version |
 | POST | `/api/parse` | `{ "text": "30 x 50 ft, two bedrooms" }` -> extracted fields and review notes |
+| GET | `/api/assistant/status` | Model configuration (not a connectivity test) |
+| POST | `/api/assistant` | Multi-turn requirement collection, validation and clarification |
 | POST | `/api/generate` | Validated planning requirements -> draft, corrected geometry, checks, alternatives, scores and estimates |
 | GET | `/docs` | Interactive OpenAPI docs |
 
@@ -85,9 +88,13 @@ A single-floor rectangular footprint is split into two wings and a central corri
 
 - v0.1.0: single-floor rectangles, limited English extraction, demonstration rules, low-wall 3D projection, area-rate estimate; no database. Location is descriptive only. Room footprints exclude explicit wall thickness and detailed architectural openings. Parking is a conceptual reserved zone, not a vehicle-access design. A failed search means this layout family could not fit, not proof of universal infeasibility.
 - v0.1.1: asymmetric wing search, score explanations, shared door/window/furniture geometry, furnished cutaway projection with orbit and zoom, comparison cards, SVG export. Still single-floor, no validated wall thickness or furniture clearances.
-- v0.2.0: LLM-backed structured requirements with validation, clarification questions and stronger layout search.
+- v0.2.0: optional OpenAI or Ollama requirement extraction, multi-turn draft, deterministic validation, clarification questions, and offline fallback. Existing spatial search is unchanged.
 - v0.3.0: sourced jurisdiction rules, verified rule metadata and more geometry checks.
 - v0.4.0: React/Three.js interface, material take-off, database and environmental integrations.
 - Phase II: additional floors, advanced models and comparative evaluation.
 
 See `docs/DEMO.md` for evaluation details. Use the code as a starting point, review and understand it with your team, and acknowledge AI assistance according to university policy.
+
+## v0.2.0 model setup
+
+See [LLM integration](docs/LLM_INTEGRATION.md) for offline, local Ollama and OpenAI setup, tests and demo prompts. No new Python dependencies. Live provider access is not required for the offline demo.

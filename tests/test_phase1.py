@@ -7,7 +7,7 @@ from app.services.planner import plan, SPECS
 class PhaseOneTests(unittest.TestCase):
     def setUp(self): self.client=TestClient(app)
     def test_health_and_dashboard(self):
-        self.assertEqual(self.client.get('/api/health').json()['version'],'0.1.1')
+        self.assertEqual(self.client.get('/api/health').json()['version'],'0.2.0')
         self.assertEqual(self.client.get('/').status_code,200)
         self.assertEqual(self.client.get('/app.js').status_code,200)
     def test_parse(self):
