@@ -1,6 +1,6 @@
 # BOB — The Builder AI
 
-Residential planning decision-support prototype | Phase I | v0.2.0
+Residential planning decision-support prototype | Phase I | v0.2.1
 
 Team CSE27-462 · Graphic Era Hill University
 
@@ -98,3 +98,7 @@ See `docs/DEMO.md` for evaluation details. Use the code as a starting point, rev
 ## v0.2.0 model setup
 
 See [LLM integration](docs/LLM_INTEGRATION.md) for offline, local Ollama and OpenAI setup, tests and demo prompts. No new Python dependencies. Live provider access is not required for the offline demo.
+
+
+### v0.2.1 reliability hotfix
+Explicit monetary extraction takes precedence over model guesses; short clarification replies are restricted to the pending field. Unsupported labels are filtered, budgets are formatted in INR, and repeated application of the same draft is prevented. Live model verification is still required.

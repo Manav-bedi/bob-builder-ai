@@ -137,6 +137,39 @@ def converse(text, previous):
     else:
         changes, unsupported = offline_extract(text, pending)
         if cfg['provider'] != 'offline': fallback_reason = 'LLM provider is not configured; offline parser used.'
+    # Monetary units and direct clarification replies are deterministic.
+    # Other offline detections fill gaps without replacing model interpretations.
+    explicit, offline_unsupported = offline_extract(text, pending)
+    short = text.strip().lower().rstrip('.!')
+    if pending and pending in explicit and re.fullmatch(
+        r'(?:yes(?: please)?|no(?: thanks)?|y|n|one|two|three|four|'
+        r'\d+(?:\.\d+)?(?:\s*(?:ft|feet|inr|rupees|lakhs?|lacs?|crores?))?)',
+        short.replace(',', '')
+    ):
+        # A direct answer is not permission to change unrelated fields.
+        changes = {pending: explicit[pending]}
+        unsupported = []
+    else:
+        for key, value in explicit.items():
+            if key == 'budget' or key not in changes:
+                # A valid metric conversion by the LLM should not be discarded
+                # just because the offline parser cannot interpret metric units.
+                if value is not None or engine == 'regex-nlp-v1':
+                    changes[key] = value
+        # Do not display model-generated claims about unrequested or supported fields.
+        supported_labels = {k.replace('_', ' ') for k in ALLOWED} | {'car parking', 'design mode', 'construction rate', 'draft setback'}
+        normalized_text = re.sub(r'[_-]+', ' ', text.casefold())
+        grounded = []
+        for item in unsupported:
+            label = re.sub(r'[_-]+', ' ', item.casefold()).strip(' .')
+            if label not in supported_labels and re.search(r'(?<!\w)' + re.escape(label) + r'(?!\w)', normalized_text):
+                grounded.append(item)
+        if engine != 'regex-nlp-v1' and all(type(changes.get(k)) in (int, float) for k in ('width', 'depth')):
+            offline_unsupported = [n for n in offline_unsupported if not n.startswith('Metric units')]
+        # Keep deterministic notices and deduplicate model labels already covered by them.
+        unsupported = offline_unsupported + [item for item in grounded if not any(item.casefold() in n.casefold() for n in offline_unsupported)]
+        # Preserve concise model labels for explicit unsupported features.
+        unsupported = [n.removesuffix(' is not modeled in this release.') for n in unsupported]
     for k,v in changes.items():
         if v is None: draft.pop(k,None)
         else: draft[k] = v
@@ -146,5 +179,5 @@ def converse(text, previous):
     if engine == 'regex-nlp-v1': notes.append('Offline rule-based extraction; unrecognized language may be missed.')
     if ready: notes.append('Unspecified design mode, rate and draft setback use the form values.')
     return {'draft':draft, 'fields':valid, 'changes':changes, 'missing':missing, 'issues':issues,
-            'ready':ready, 'question':QUESTIONS.get(pending), 'unsupported':unsupported, 'engine':engine,
+            'ready':ready, 'question':('You requested ' + str(draft['floors']) + ' floors. This prototype supports only one floor. Enter 1 to continue.' if pending == 'floors' and 'floors' in issues else QUESTIONS.get(pending)), 'unsupported':unsupported, 'engine':engine,
             'fallback_reason':fallback_reason, 'notes':notes}
